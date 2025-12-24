@@ -1,0 +1,63 @@
+{
+  "app": {
+    "title": "تطبيق الطقس",
+    "selectCity": "اختر المدينة",
+    "date": "التاريخ",
+    "time": "الوقت"
+  },
+
+  "buttons": {
+    "english": "إنجليزي",
+    "arabic": "عربي"
+  },
+
+  "temperature": {
+    "min": "الصغرى",
+    "max": "الكبرى",
+    "degree": "درجة الحرارة"
+  },
+
+  "weather": {
+    "loading": "جاري تحميل بيانات الطقس",
+    "error": "حدث خطأ أثناء جلب بيانات الطقس"
+  },
+
+  "weatherDescriptions": {
+    "clear sky": "سماء صافية",
+    "few clouds": "غيوم قليلة",
+    "scattered clouds": "غيوم متفرقة",
+    "broken clouds": "غيوم متقطعة",
+    "shower rain": "أمطار خفيفة",
+    "rain": "أمطار",
+    "thunderstorm": "عاصفة رعدية",
+    "snow": "ثلوج",
+    "mist": "ضباب",
+    "overcast clouds": "غيوم مبلده",
+    "haze": "ضباب"
+  },
+
+  "cities": {
+  "cairo": "القاهرة",
+  "riyadh": "الرياض",
+  "abu_dhabi": "أبو ظبي",
+  "doha": "الدوحة",
+  "kuwait": "الكويت",
+  "manama": "المنامة",
+  "muscat": "مسقط",
+  "baghdad": "بغداد",
+  "damascus": "دمشق",
+  "beirut": "بيروت",
+  "amman": "عمّان",
+  "jerusalem": "القدس",
+  "tripoli": "طرابلس",
+  "tunis": "تونس",
+  "algiers": "الجزائر",
+  "rabat": "الرباط",
+  "nouakchott": "نواكشوط",
+  "khartoum": "الخرطوم",
+  "mogadishu": "مقديشو",
+  "djibouti": "جيبوتي",
+  "moroni": "موروني"
+}
+
+}

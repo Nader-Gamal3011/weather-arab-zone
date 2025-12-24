@@ -1,0 +1,50 @@
+{
+  "app": {
+    "title": "Weather App",
+    "selectCity": "Select City",
+    "date": "Date",
+    "time": "Time"
+  },
+
+  "buttons": {
+    "english": "English",
+    "arabic": "Arabic"
+  },
+
+  "temperature": {
+    "min": "Min",
+    "max": "Max",
+    "degree": "Temperature"
+  },
+
+  "weather": {
+    "loading": "Loading weather data",
+    "error": "Error while fetching weather data"
+  },
+
+ "cities": {
+  "cairo": "Cairo",
+  "riyadh": "Riyadh",
+  "abu_dhabi": "Abu Dhabi",
+  "doha": "Doha",
+  "kuwait": "Kuwait",
+  "manama": "Manama",
+  "muscat": "Muscat",
+  "baghdad": "Baghdad",
+  "damascus": "Damascus",
+  "beirut": "Beirut",
+  "amman": "Amman",
+  "jerusalem": "Jerusalem",
+  "tripoli": "Tripoli",
+  "tunis": "Tunis",
+  "algiers": "Algiers",
+  "rabat": "Rabat",
+  "nouakchott": "Nouakchott",
+  "khartoum": "Khartoum",
+  "mogadishu": "Mogadishu",
+  "djibouti": "Djibouti",
+  "moroni": "Moroni"
+}
+
+
+}

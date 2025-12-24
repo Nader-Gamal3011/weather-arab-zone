@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌦️ Weather-arab-zone App
 
  (react)تطبيق طقس حديث مبني باستخدام
@@ -131,5 +132,11 @@ src/
  │   ├─ ar.json
  │   └─ en.json
  └─ i18n.js
+
+
+=======
+# weather-arab-zone
+ A modern weather app built with React that displays real-time weather for Arab cities with Arabic &amp; English support.
+>>>>>>> b978a469c07eff523ae5be0cbb57c7a929096c38
 
 
